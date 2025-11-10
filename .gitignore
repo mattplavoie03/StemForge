@@ -1,0 +1,24 @@
+# Python / FastAPI
+.venv/
+__pycache__/
+*.py[cod]
+uploads/
+separated/
+.npm-cache/
+
+# Logs
+*.log
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+frontend/.npm-cache/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+
